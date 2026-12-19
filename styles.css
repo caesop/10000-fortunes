@@ -1,0 +1,502 @@
+/*General CSS*/
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fff9ef;
+    color: #6d5244;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3{
+    font-family: 'Times New Roman', Times, serif;
+    color: #552222;
+    margin: 0 0 .75rem;
+}
+
+h1{
+    font-size: 2.1rem;
+}
+
+h2{
+    font-size: 1.75rem;
+}
+
+h3, .cards>article h2{
+    font-size: 1.25rem;
+}
+
+p{
+    margin: 0 0 1rem;
+    line-height: 1.4;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+main{
+    width: 90%;
+    max-width: 107.5rem;
+    margin: 1.5rem auto 2rem;
+    flex: 1;
+}
+
+/*Header CSS*/
+header{
+    background-color: #f5e6cd;
+    padding: 1rem 0;
+}
+
+.header-content{
+    width: 90%;
+    max-width: 107.5rem;
+    margin: 0 auto;
+}
+
+.logo{
+    color: #552222;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 1rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.logo>img{
+    width: 3rem;
+    margin-right: .5rem;
+}
+
+nav{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: .5rem;
+}
+
+nav>a{
+    background-color: #fff9ef;
+    color: #552222;
+    border: 1px solid #d5b990;
+    grid-column: span 2;
+    font-size: .9rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    padding: .6rem .2rem;
+    transition: background-color .25s, color .25s;
+}
+
+nav>a:nth-child(4){
+    grid-column: span 4;
+}
+
+nav>a.active, nav>a:hover{
+    background-color: #8f2a2a;
+    color: #fff;
+    border-color: #8f2a2a;
+}
+
+/*Main Content CSS*/
+.panel, .cards>article{
+    background-color: #fffcf7;
+    border: 1px solid #d5b990;
+    padding: 1rem;
+}
+
+.columns{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.hero, .story{
+    margin-bottom: 1.5rem;
+}
+
+.hero-text{
+    background-color: #f5e6cd;
+}
+
+.hero h1{
+    font-size: 2rem;
+}
+
+.hero h1 br{
+    display: none;
+}
+
+.wide-image{
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+.hero-image{
+    animation: fade-in .8s ease-in-out;
+}
+
+@keyframes fade-in{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+.button, input[type=submit]{
+    display: block;
+    background-color: #8f2a2a;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    padding: .65rem 1rem;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    transition: background-color .25s, color .25s;
+}
+
+.button:hover, input[type=submit]:hover{
+    background-color: #552222;
+}
+
+/*Card CSS*/
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cards>article{
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: .75rem;
+}
+
+.cards>article>img{
+    width: 35%;
+    aspect-ratio: 150 / 176;
+    object-fit: cover;
+}
+
+.cards>article>div{
+    flex: 1;
+    min-width: 0;
+    padding-top: .5rem;
+}
+
+.cards p{
+    font-size: .95rem;
+    margin: 0;
+}
+
+.process>article>img{
+    width: 32%;
+    aspect-ratio: 130 / 146;
+}
+
+.product-info{
+    margin-top: 1.5rem;
+}
+
+/*Form and Contact CSS*/
+form{
+    margin-top: 1rem;
+}
+
+label{
+    display: block;
+    color: #552222;
+    font-weight: bold;
+    margin: 0 0 .5rem;
+}
+
+input, textarea{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+input:not([type=submit]), textarea{
+    background-color: #fff;
+    color: #552222;
+    border: 1px solid #d5b990;
+    margin: 0 0 1.5rem;
+    padding: .65rem;
+}
+
+input:focus, textarea:focus{
+    outline: 2px solid #8f2a2a;
+    outline-offset: 1px;
+}
+
+textarea{
+    min-height: 6rem;
+    resize: vertical;
+}
+
+#form-message{
+    margin: .75rem 0 0;
+    font-weight: bold;
+}
+
+#form-message:empty{
+    display: none;
+}
+
+.catering img{
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+.contact h3{
+    margin-top: 1.5rem;
+}
+
+.contact .button{
+    margin-top: 1.5rem;
+}
+
+.contact .wide-image{
+    aspect-ratio: 452 / 630;
+    object-position: center;
+}
+
+.contact p{
+    overflow-wrap: break-word;
+}
+
+/*Footer CSS*/
+body>footer{
+    background-color: #552222;
+    color: #fff9ef;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.footer-content{
+    width: 90%;
+    max-width: 107.5rem;
+    margin: 0 auto;
+}
+
+.copyright{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin: .5rem 0;
+}
+
+.location p{
+    color: #f0d9b2;
+    margin: .25rem 0 1rem;
+}
+
+.contact-button{
+    display: block;
+    background-color: #f0d9b2;
+    color: #552222;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding: .75rem 1rem;
+    transition: background-color .25s, color .25s;
+}
+
+.contact-button:hover{
+    background-color: #fff9ef;
+    color: #552222;
+}
+
+/*Desktop CSS*/
+@media (min-width:1000px){
+    header{
+        padding: 1.5rem 0;
+    }
+    .header-content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+    }
+    .logo{
+        margin: 0;
+        font-size: 1.9rem;
+        white-space: nowrap;
+    }
+    .logo>img{
+        width: 4rem;
+    }
+    nav{
+        width: 62%;
+        display: flex;
+    }
+    nav>a{
+        flex: 1;
+        padding: .85rem .25rem;
+    }
+    main{
+        margin: 2rem auto 3rem;
+    }
+    h1{
+        font-size: 3rem;
+    }
+    h2{
+        font-size: 2rem;
+    }
+    h3, .cards>article h2{
+        font-size: 1.6rem;
+    }
+    .columns{
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 2.5rem;
+        align-items: stretch;
+    }
+    .panel{
+        padding: 1.6rem;
+    }
+    .panel p{
+        font-size: 1.15rem;
+    }
+    .hero h1{
+        font-size: 3rem;
+    }
+    .hero h1 br{
+        display: inline;
+    }
+    .wide-image{
+        height: 100%;
+        aspect-ratio: 2.5 / 1;
+        min-height: 0;
+    }
+    .button, input[type=submit]{
+        width: 65%;
+    }
+    .hero, .story{
+        margin-bottom: 1.5rem;
+    }
+    .cards{
+        flex-direction: row;
+        gap: 2rem;
+    }
+    .cards>article{
+        flex: 1;
+        min-width: 0;
+        display: block;
+        padding: 1rem;
+    }
+    .cards>article>img{
+        width: 100%;
+        aspect-ratio: 500 / 155;
+    }
+    .cards>article>div{
+        padding-top: .75rem;
+    }
+    .cards p{
+        font-size: 1rem;
+    }
+    .process>article>img{
+        aspect-ratio: 500 / 140;
+    }
+    .product-info{
+        margin-top: 2rem;
+    }
+    .orders{
+        grid-template-columns: 1.6fr 1fr;
+    }
+    .form-fields{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 1.5rem;
+    }
+    textarea{
+        min-height: 7rem;
+    }
+    input[type=submit]{
+        width: 40%;
+    }
+    .contact .wide-image{
+        aspect-ratio: 840 / 620;
+    }
+    .contact .button{
+        margin-top: 2rem;
+    }
+    body>footer{
+        padding: 2rem 0;
+    }
+    .footer-content{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .footer-content>*{
+        width: 28%;
+    }
+    .location p{
+        margin-bottom: 0;
+    }
+    .contact-button{
+        max-width: 20rem;
+    }
+}
+
+@media (min-width:1500px){
+    nav>a{
+        font-size: 1.15rem;
+    }
+    .hero h1{
+        font-size: 3.5rem;
+    }
+    .panel p{
+        font-size: 1.5rem;
+    }
+    .cards p{
+        font-size: 1.3rem;
+    }
+    h2{
+        font-size: 2.5rem;
+    }
+    h3, .cards>article h2{
+        font-size: 1.9rem;
+    }
+    .cards>article{
+        min-height: 17rem;
+    }
+    .process>article{
+        min-height: 15rem;
+    }
+    .catering img{
+        margin-top: 1.5rem;
+    }
+    .contact h3{
+        margin-top: 2rem;
+    }
+    body>footer{
+        padding: 2.5rem 0;
+    }
+}
+
+@media (prefers-reduced-motion:reduce){
+    .hero-image{
+        animation: none;
+    }
+    nav>a, .button, input[type=submit], .contact-button{
+        transition: none;
+    }
+}
